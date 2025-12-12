@@ -1,0 +1,69 @@
+# Git Ignore File for YOLOv8 Training Project
+
+# Dataset - DO NOT upload to GitHub
+dataset-9/
+*.zip
+*.tar.gz
+
+# Training outputs
+runs/
+wandb/
+weights/
+
+# Model weights (download fresh on Kaggle)
+*.pt
+*.pth
+*.weights
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+venv/
+ENV/
+env/
+
+# Logs
+*.log
+
+# Cache files
+*.cache
+labels.cache

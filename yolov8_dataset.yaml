@@ -1,0 +1,20 @@
+# YOLOv8 Dataset Configuration
+# Dataset: Dairy Cow Behavior Recognition
+
+# Path to dataset root (absolute path)
+path: c:\Users\sumit\Sumit-Personal\college-projects\mini\fifth\project\dataset-9
+
+# Paths to train/val/test images (relative to 'path')
+train: train/images
+val: valid/images
+test: test/images
+
+# Number of classes
+nc: 4
+
+# Class names
+names:
+  0: Drinking
+  1: Eating
+  2: Sitting
+  3: Standing

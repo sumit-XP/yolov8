@@ -1,0 +1,21 @@
+# YOLOv8 Dataset Configuration for Kaggle
+# This file should be used when training on Kaggle
+
+# IMPORTANT: Update this path to match your Kaggle dataset
+# Example: /kaggle/input/your-dataset-name/dataset-9
+path: /kaggle/input/5th-sem-mini-dataset9/dataset-9
+
+# Paths to train/val/test images (relative to 'path')
+train: train/images
+val: valid/images
+test: test/images
+
+# Number of classes
+nc: 4
+
+# Class names
+names:
+  0: Drinking
+  1: Eating
+  2: Sitting
+  3: Standing

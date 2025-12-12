@@ -1,0 +1,21 @@
+# YOLOv8 Dataset Configuration for Dairy Cow Behavior Recognition
+# This file defines the dataset paths and classes for YOLOv8 training
+
+# Dataset root path (update this to match your dataset location)
+path: dataset-9
+
+# Train/Val/Test splits (COCO format)
+train: train
+val: valid
+test: test
+
+# Number of classes
+nc: 5
+
+# Class names
+names:
+  0: behavior
+  1: Drinking
+  2: Eating
+  3: Sitting
+  4: Standing
